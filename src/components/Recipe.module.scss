@@ -28,6 +28,11 @@
   border: 1px solid var(--gray-2);
   border-bottom-left-radius: 20px;
   border-bottom-right-radius: 20px;
+  h2 {
+    margin-top: 0;
+    font-size: 1.17em;
+    text-align: center;
+  }
 }
 
 .recipe {

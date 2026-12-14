@@ -9,7 +9,7 @@ function Recipe({ title, image, liked, onToggle }) {
       <div
         className={`${styles.recipeTitle} d-flex flex-column justify-content-center align-items-center`}
       >
-        <h3 className="mb-10">{title}</h3>
+        <h2 className="mb-10">{title}</h2>
         <button
           type="button"
           className={styles.favorite}
@@ -17,7 +17,10 @@ function Recipe({ title, image, liked, onToggle }) {
           aria-label={`${liked ? "Remove" : "Add"} ${title} ${liked ? "from" : "to"} favorites`}
           onClick={onToggle}
         >
-          <i className={`fa-solid fa-heart ${liked ? "text-primary" : ""}`}></i>
+          <i
+            className={`fa-solid fa-heart ${liked ? "text-primary" : ""}`}
+            aria-hidden="true"
+          ></i>
         </button>
       </div>
     </div>

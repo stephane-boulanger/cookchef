@@ -26,3 +26,9 @@ ul {
 img {
   max-width: 100%;
 }
+
+// Keyboard focus stays visible on every control, with enough contrast on white.
+:focus-visible {
+  outline: 3px solid var(--gray-1);
+  outline-offset: 2px;
+}

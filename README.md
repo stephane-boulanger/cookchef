@@ -36,6 +36,16 @@ GitHub Pages.
 - Styling uses SCSS modules per component and a small hand-written utility layer in `src/assets/styles/`
   (flex helpers, spacing, theme variables).
 
+## Accessibility
+
+- Every control is reachable with the keyboard: Tab goes to the search field, then to each heart button, which
+  Enter or Space toggles. The focused control shows a visible outline.
+- Photos and the logo have alternative text; the heart icon is hidden from screen readers and its button is
+  labelled ("Add ... to favorites") with its pressed state.
+- One `header`, `main` and `footer` landmark; headings go from `h1` to `h2`.
+- Lighthouse 13.8.0 on the production build (desktop Chrome, local preview, 14 December 2026): accessibility 100,
+  best practices 100. Full report: [docs/lighthouse-report.html](docs/lighthouse-report.html).
+
 ## Limits
 
 - Static data: no backend, no routing.
@@ -60,3 +70,4 @@ placeholder, were rewritten to describe the photos.
 
 Unit tests and a GitHub Actions workflow (tests, then build) came with the following change.
 The site is then published on GitHub Pages by a second workflow on every push to `main`.
+An accessibility pass followed: landmarks, heading order, visible keyboard focus.
