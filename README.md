@@ -7,6 +7,8 @@ saved as favorites.
 Learning project started in October 2022 while training as a web developer, kept here as it was and brought
 up to date in December 2026.
 
+**Live demo: https://stephane-boulanger.github.io/cookchef/**
+
 ![Cookchef home page](docs/screenshot.png)
 
 ## Quick start
@@ -20,7 +22,8 @@ npm install && npm start
 The site opens on http://localhost:3000. `npm run build` produces the static site in `dist/`.
 
 `npm test` runs the unit tests (Vitest, 12 tests on the search and favorites logic in `src/recipes.js`).
-GitHub Actions runs the tests and the build on every pull request and on `main`.
+GitHub Actions runs the tests and the build on every pull request and on `main`, and publishes `main` to
+GitHub Pages.
 
 ## How it works
 
@@ -56,3 +59,4 @@ did nothing, were removed. The interface is now in English, and the recipe title
 placeholder, were rewritten to describe the photos.
 
 Unit tests and a GitHub Actions workflow (tests, then build) came with the following change.
+The site is then published on GitHub Pages by a second workflow on every push to `main`.
