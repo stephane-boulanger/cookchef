@@ -43,7 +43,7 @@ GitHub Pages.
 - Photos and the logo have alternative text; the heart icon is hidden from screen readers and its button is
   labelled ("Add ... to favorites") with its pressed state.
 - One `header`, `main` and `footer` landmark; headings go from `h1` to `h2`.
-- Lighthouse 13.8.0 on the production build (desktop Chrome, local preview, 14 December 2026): accessibility 100,
+- Lighthouse 13.8.0 on the production build (Chrome with mobile emulation, local preview, 14 December 2026): accessibility 100,
   best practices 100. Full report: [docs/lighthouse-report.html](docs/lighthouse-report.html).
 
 ## Limits
