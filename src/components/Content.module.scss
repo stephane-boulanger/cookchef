@@ -39,3 +39,9 @@
   color: var(--text-muted);
   overflow-wrap: anywhere;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .search input {
+    transition: none;
+  }
+}

@@ -62,7 +62,8 @@
     transition: none;
   }
   .recipe:hover,
-  .recipe:hover img {
+  .recipe:hover img,
+  .favorite:active {
     transform: none;
   }
 }
