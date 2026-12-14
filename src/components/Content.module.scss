@@ -1,28 +1,47 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
-  gap: 20px;
+  gap: 24px;
 }
 
 .search {
-  width: 100%;
-  max-width: 400px;
-  margin-bottom: 20px;
-  padding: 10px 15px;
-  border: 1px solid #ccc;
-  border-radius: 20px;
-  font: inherit;
+  position: relative;
+  max-width: 420px;
+  margin-bottom: 30px;
+  i {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+  input {
+    width: 100%;
+    padding: 12px 16px 12px 44px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background-color: var(--surface);
+    color: var(--text-color);
+    font: inherit;
+    transition: border-color 0.2s;
+    &::placeholder {
+      color: var(--text-muted);
+      opacity: 1;
+    }
+    &:hover {
+      border-color: var(--text-muted);
+    }
+  }
 }
 
 .empty {
+  color: var(--text-muted);
   overflow-wrap: anywhere;
 }
 
-.contentCard {
-  width: 100%;
-}
-
-.elem {
-  height: 200px;
-  border: 1px solid red;
+@media (prefers-reduced-motion: reduce) {
+  .search input {
+    transition: none;
+  }
 }
