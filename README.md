@@ -1,5 +1,7 @@
 # Cookchef
 
+[![CI](https://github.com/stephane-boulanger/cookchef/actions/workflows/ci.yml/badge.svg)](https://github.com/stephane-boulanger/cookchef/actions/workflows/ci.yml)
+
 A small recipe gallery built with React: a responsive grid of recipe cards that can be searched by title and
 saved as favorites.
 Learning project started in October 2022 while training as a web developer, kept here as it was and brought
@@ -9,13 +11,16 @@ up to date in December 2026.
 
 ## Quick start
 
-Requires Node.js 20.19+ (or 22.12+).
+Requires Node.js 22.x (22.12.0 or later), 24.x, or 26.0.0 and above.
 
 ```bash
 npm install && npm start
 ```
 
 The site opens on http://localhost:3000. `npm run build` produces the static site in `dist/`.
+
+`npm test` runs the unit tests (Vitest, 12 tests on the search and favorites logic in `src/recipes.js`).
+GitHub Actions runs the tests and the build on every pull request and on `main`.
 
 ## How it works
 
@@ -33,7 +38,7 @@ The site opens on http://localhost:3000. `npm run build` produces the static sit
 - Static data: no backend, no routing.
 - Favorites stay in one browser: no account, no sync.
 - Search matches the title only, ignoring case.
-- No automated tests.
+- Tests cover the search and favorites logic, not the rendered components.
 
 ## Changes since 2022
 
@@ -49,3 +54,5 @@ two at 768 px, three at 1440 px, with no horizontal scrolling. Captures:
 Search by title and persistent favorites were added next. The placeholder menu, cart and sign-in buttons, which
 did nothing, were removed. The interface is now in English, and the recipe titles, most of which were the same
 placeholder, were rewritten to describe the photos.
+
+Unit tests and a GitHub Actions workflow (tests, then build) came with the following change.
