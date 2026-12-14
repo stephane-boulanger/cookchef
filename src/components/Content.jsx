@@ -20,7 +20,7 @@ function Content() {
   const recipes = filterByTitle(data, query);
 
   return (
-    <div className="flex-fill container p-20">
+    <main className="flex-fill container p-20">
       <h1 className="my-30">Discover our new recipes</h1>
       <input
         type="search"
@@ -47,7 +47,7 @@ function Content() {
           </div>
         )}
       </div>
-    </div>
+    </main>
   );
 }
 
