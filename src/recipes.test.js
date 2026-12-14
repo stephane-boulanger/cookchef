@@ -56,6 +56,7 @@ describe("search by title", () => {
 describe("favorites", () => {
   it("adds an id that is not a favorite and removes one that is", () => {
     expect(toggleFavorite([], "a")).toEqual(["a"]);
+    expect(toggleFavorite(["a"], "b")).toEqual(["a", "b"]);
     expect(toggleFavorite(["a", "b"], "a")).toEqual(["b"]);
   });
 
@@ -69,6 +70,13 @@ describe("favorites", () => {
     const storage = fakeStorage();
     saveFavorites(storage, ["a", "c"]);
     expect(loadFavorites(storage)).toEqual(["a", "c"]);
+  });
+
+  it("stores the ids as JSON under the documented key", () => {
+    const storage = fakeStorage();
+    saveFavorites(storage, ["a"]);
+    expect(FAVORITES_KEY).toBe("cookchef:favorites");
+    expect(storage.getItem("cookchef:favorites")).toBe('["a"]');
   });
 
   it("starts empty when nothing was saved", () => {

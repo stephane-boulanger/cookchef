@@ -11,7 +11,7 @@ up to date in December 2026.
 
 ## Quick start
 
-Requires Node.js 22.12+ (or 24+).
+Requires Node.js 22.x (22.12.0 or later), 24.x, or 26.0.0 and above.
 
 ```bash
 npm install && npm start
@@ -19,7 +19,7 @@ npm install && npm start
 
 The site opens on http://localhost:3000. `npm run build` produces the static site in `dist/`.
 
-`npm test` runs the unit tests (Vitest, 11 tests on the search and favorites logic in `src/recipes.js`).
+`npm test` runs the unit tests (Vitest, 12 tests on the search and favorites logic in `src/recipes.js`).
 GitHub Actions runs the tests and the build on every pull request and on `main`.
 
 ## How it works
