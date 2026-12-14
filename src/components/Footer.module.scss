@@ -1,4 +1,6 @@
 .footer {
-  background-color: var(--gray-1);
-  color: white;
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  font-size: 0.875rem;
+  text-align: center;
 }

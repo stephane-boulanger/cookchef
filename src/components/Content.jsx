@@ -22,15 +22,17 @@ function Content() {
   return (
     <main className="flex-fill container p-20">
       <h1 className="my-30">Discover our new recipes</h1>
-      <input
-        type="search"
-        className={styles.search}
-        placeholder="Search recipes by title"
-        aria-label="Search recipes by title"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-      />
-      <div className={`card p-20 ${styles.contentCard}`}>
+      <div className={styles.search}>
+        <i className="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input
+          type="search"
+          placeholder="Search recipes by title"
+          aria-label="Search recipes by title"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
+      </div>
+      <div>
         {recipes.length === 0 ? (
           <p role="status" className={styles.empty}>No recipe matches “{query.trim()}”.</p>
         ) : (

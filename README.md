@@ -34,7 +34,7 @@ GitHub Pages.
   the browser's `localStorage` (key `cookchef:favorites`), so they survive a reload.
 - `src/recipes.js` holds the search and favorites logic as plain functions, separate from the components.
 - Styling uses SCSS modules per component and a small hand-written utility layer in `src/assets/styles/`
-  (flex helpers, spacing, theme variables).
+  (flex helpers, spacing, theme variables for the light and dark modes).
 
 ## Accessibility
 
@@ -45,6 +45,21 @@ GitHub Pages.
 - One `header`, `main` and `footer` landmark; headings go from `h1` to `h2`.
 - Lighthouse 13.8.0 on the production build (desktop Chrome, local preview, 14 December 2026): accessibility 100,
   best practices 100. Full report: [docs/lighthouse-report.html](docs/lighthouse-report.html).
+
+## Design
+
+A visual pass on 14 December 2026: one set of theme variables, a dark mode that follows the system setting,
+cards with a border and a hover lift, an outlined heart that fills when the recipe is a favorite, a search field
+with an icon. Animations are disabled when the system asks for reduced motion.
+
+| | Before | After |
+|---|---|---|
+| 1440 px | ![Before, 1440 px](docs/screenshots/before-1440.jpg) | ![After, 1440 px](docs/screenshots/after-1440.jpg) |
+| 375 px | ![Before, 375 px](docs/screenshots/before-375.jpg) | ![After, 375 px](docs/screenshots/after-375.jpg) |
+
+Dark mode:
+
+![Dark mode, 1440 px](docs/screenshots/after-dark-1440.jpg)
 
 ## Limits
 
@@ -71,3 +86,4 @@ placeholder, were rewritten to describe the photos.
 Unit tests and a GitHub Actions workflow (tests, then build) came with the following change.
 The site is then published on GitHub Pages by a second workflow on every push to `main`.
 An accessibility pass followed: landmarks, heading order, visible keyboard focus.
+A design pass closed the series: see the Design section above.

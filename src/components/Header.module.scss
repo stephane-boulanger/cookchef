@@ -1,9 +1,16 @@
 .header {
   padding: 10px 20px;
-  background-color: white;
+  background-color: var(--surface);
   box-shadow: var(--box-shadow-nav);
   color: var(--primary);
   img {
     width: 130px;
+  }
+  // The logo file has a white background: blend it into the dark header.
+  @media (prefers-color-scheme: dark) {
+    img {
+      filter: invert(1) hue-rotate(180deg);
+      mix-blend-mode: screen;
+    }
   }
 }
