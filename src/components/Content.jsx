@@ -32,7 +32,7 @@ function Content() {
       />
       <div className={`card p-20 ${styles.contentCard}`}>
         {recipes.length === 0 ? (
-          <p role="status">No recipe matches “{query.trim()}”.</p>
+          <p role="status" className={styles.empty}>No recipe matches “{query.trim()}”.</p>
         ) : (
           <div className={styles.grid}>
             {recipes.map((r) => (
