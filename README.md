@@ -1,6 +1,6 @@
 # Cookchef
 
-A small recipe gallery built with React: a responsive grid of recipe cards that can be liked with a click.
+A small recipe gallery built with React: a three-column grid of recipe cards that can be liked with a click.
 Learning project started in October 2022 while training as a web developer, kept here as it was and brought
 up to date in December 2026.
 
@@ -29,6 +29,7 @@ The site opens on http://localhost:3000. `npm run build` produces the static sit
 
 - Static data: no backend, no routing; the "panier" and "connexion" buttons are placeholders.
 - The like state is not persisted.
+- Fixed three-column layout designed for desktop: no mobile breakpoint.
 - No automated tests.
 - Interface text is in French.
 
