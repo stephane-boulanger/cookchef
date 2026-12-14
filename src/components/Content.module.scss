@@ -1,13 +1,11 @@
 .grid {
   display: grid;
-  place-content: center;
-  grid-template-columns: repeat(3, 350px);
-  grid-auto-columns: repeat(3, 350px);
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
   gap: 20px;
 }
 
 .contentCard {
-  width: 1130px;
+  width: 100%;
 }
 
 .elem {
