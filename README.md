@@ -1,6 +1,7 @@
 # Cookchef
 
-A small recipe gallery built with React: a responsive grid of recipe cards that can be liked with a click.
+A small recipe gallery built with React: a responsive grid of recipe cards that can be searched by title and
+saved as favorites.
 Learning project started in October 2022 while training as a web developer, kept here as it was and brought
 up to date in December 2026.
 
@@ -20,17 +21,19 @@ The site opens on http://localhost:3000. `npm run build` produces the static sit
 
 - `src/App.jsx` assembles three components: `Header`, `Content`, `Footer`.
 - `src/components/Content.jsx` renders one `Recipe` card per entry of `src/components/data/recipe.js`
-  (13 recipes, static data, photos hot-linked from Unsplash).
-- `src/components/Recipe.jsx` keeps a local `liked` state (`useState`) toggled on click.
+  (13 recipes, static data, photos hot-linked from Unsplash), filtered by the search field.
+- `src/components/Recipe.jsx` shows a card and its heart button; favorites are held in `Content` and saved in
+  the browser's `localStorage` (key `cookchef:favorites`), so they survive a reload.
+- `src/recipes.js` holds the search and favorites logic as plain functions, separate from the components.
 - Styling uses SCSS modules per component and a small hand-written utility layer in `src/assets/styles/`
   (flex helpers, spacing, theme variables).
 
 ## Limits
 
-- Static data: no backend, no routing; the "panier" and "connexion" buttons are placeholders.
-- The like state is not persisted.
+- Static data: no backend, no routing.
+- Favorites stay in one browser: no account, no sync.
+- Search matches the title only, ignoring case.
 - No automated tests.
-- Interface text is in French.
 
 ## Changes since 2022
 
@@ -42,3 +45,7 @@ The grid was then made fluid (it was a fixed three-column, 1130 px wide layout):
 two at 768 px, three at 1440 px, with no horizontal scrolling. Captures:
 [375 px](docs/screenshots/layout-375.jpg), [768 px](docs/screenshots/layout-768.jpg),
 [1440 px](docs/screenshots/layout-1440.jpg).
+
+Search by title and persistent favorites were added next. The placeholder menu, cart and sign-in buttons, which
+did nothing, were removed. The interface is now in English, and the recipe titles, most of which were the same
+placeholder, were rewritten to describe the photos.
