@@ -5,7 +5,10 @@ function Footer() {
     <footer
       className={`${styles.footer} d-flex flex-row align-items-center justify-content-center p-20`}
     >
-      <p>Copyright © 2022 Cookchef Dyma, Inc.</p>
+      <p>
+        Learning project started in 2022.{" "}
+        <a href="https://github.com/stephane-boulanger/cookchef">Source on GitHub</a>
+      </p>
     </footer>
   );
 }

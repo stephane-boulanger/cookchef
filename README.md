@@ -43,12 +43,12 @@ GitHub Pages.
 - Photos and the logo have alternative text; the heart icon is hidden from screen readers and its button is
   labelled ("Add ... to favorites") with its pressed state.
 - One `header`, `main` and `footer` landmark; headings go from `h1` to `h2`.
-- Lighthouse 13.8.0 on the production build (Chrome with mobile emulation, local preview, 14 December 2026): accessibility 100,
+- Lighthouse 13.8.0 on the production build (Chrome with mobile emulation, local preview): accessibility 100,
   best practices 100. Full report: [docs/lighthouse-report.html](docs/lighthouse-report.html).
 
 ## Design
 
-A visual pass: one set of theme variables, a dark mode that follows the system setting,
+One set of theme variables, a dark mode that follows the system setting,
 cards with a border and a hover lift, an outlined heart that fills when the recipe is a favorite, a search field
 with an icon. Animations are disabled when the system asks for reduced motion.
 
@@ -70,20 +70,6 @@ Dark mode:
 
 ## Changes since 2022
 
-The original history is untouched. The maintenance commit replaces Create React App
-(no longer maintained) with Vite, moves to React 19, bundles Font Awesome locally instead of a hosted kit,
-and adds this README. `npm audit` reported 0 vulnerabilities when it was made.
-
-The grid was then made fluid (it was a fixed three-column, 1130 px wide layout): one column at 375 px,
-two at 768 px, three at 1440 px, with no horizontal scrolling. Captures:
-[375 px](docs/screenshots/layout-375.jpg), [768 px](docs/screenshots/layout-768.jpg),
-[1440 px](docs/screenshots/layout-1440.jpg).
-
-Search by title and persistent favorites were added next. The placeholder menu, cart and sign-in buttons, which
-did nothing, were removed. The interface is now in English, and the recipe titles, most of which were the same
-placeholder, were rewritten to describe the photos.
-
-Unit tests and a GitHub Actions workflow (tests, then build) came with the following change.
-The site is then published on GitHub Pages by a second workflow on every push to `main`.
-An accessibility pass followed: landmarks, heading order, visible keyboard focus.
-A design pass closed the series: see the Design section above.
+The original history is untouched. Since then: Vite and React 19 instead of Create React App, a responsive grid,
+search and saved favorites, an English interface, unit tests, continuous integration, a published site, keyboard
+and screen reader support, and a dark mode.
