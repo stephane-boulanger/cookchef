@@ -4,8 +4,8 @@
 
 A small recipe gallery built with React: a responsive grid of recipe cards that can be searched by title and
 saved as favorites.
-Learning project started in October 2022 while training as a web developer, kept here as it was and brought
-up to date in December 2026.
+Learning project started in October 2022 while training as a web developer, with its original history
+kept and its tooling brought up to date.
 
 **Live demo: https://stephane-boulanger.github.io/cookchef/**
 
@@ -48,7 +48,7 @@ GitHub Pages.
 
 ## Design
 
-A visual pass on 14 December 2026: one set of theme variables, a dark mode that follows the system setting,
+A visual pass: one set of theme variables, a dark mode that follows the system setting,
 cards with a border and a hover lift, an outlined heart that fills when the recipe is a favorite, a search field
 with an icon. Animations are disabled when the system asks for reduced motion.
 
@@ -70,9 +70,9 @@ Dark mode:
 
 ## Changes since 2022
 
-The original history is untouched. The December 2026 maintenance commit replaces Create React App
+The original history is untouched. The maintenance commit replaces Create React App
 (no longer maintained) with Vite, moves to React 19, bundles Font Awesome locally instead of a hosted kit,
-and adds this README. `npm audit` reports 0 vulnerabilities at that date.
+and adds this README. `npm audit` reported 0 vulnerabilities when it was made.
 
 The grid was then made fluid (it was a fixed three-column, 1130 px wide layout): one column at 375 px,
 two at 768 px, three at 1440 px, with no horizontal scrolling. Captures:
