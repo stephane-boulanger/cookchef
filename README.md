@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/stephane-boulanger/cookchef/actions/workflows/ci.yml/badge.svg)](https://github.com/stephane-boulanger/cookchef/actions/workflows/ci.yml)
 
+**Find a dish, tap the heart, and your favorites are still there tomorrow.**
+
 A small recipe gallery built with React: a responsive grid of recipe cards that can be searched by title and
 saved as favorites.
 Learning project started in October 2022 while training as a web developer, with its original history
